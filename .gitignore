@@ -1,0 +1,5 @@
+build/
+dist/
+temp_plots/
+**/_pycache_/
+venv/
