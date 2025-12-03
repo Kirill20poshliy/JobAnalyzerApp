@@ -1,5 +1,5 @@
 build/
 dist/
 temp_plots/
-**/_pycache_/
+**/__pycache__/
 venv/
